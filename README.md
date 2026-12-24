@@ -7,7 +7,7 @@ Me interesa entender dónde se traba una tarea, convertir esa necesidad en requi
 ## Proyectos destacados
 
 | Proyecto | Mi aporte y resultados |
-| :--- | :--- |
+| :----------------------- | :------------------------------------------- |
 | 01 · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop) | Desarrollé con asistencia de Codex un plugin para cambiar de actividad en Obsidian sin reorganizar las notas. La versión 0.10.0 superó 91 pruebas de Node y 8 de despliegue. |
 | 02 · [TrámitesFácil](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/gestion-de-proyectos-digitales/tramites-facil) | Propuse una app para acompañar a personas mayores en trámites digitales y definí sus secciones. El equipo priorizó la ayuda humana tras evaluar 10 funciones. |
 | 03 · [Logística de primera milla](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-v/tp-02-primera-milla) | Organicé gran parte del trabajo. En una simulación con 310 depósitos, el equipo redujo el costo un 7,33 % y asignó a los 1.100 vendedores. |
