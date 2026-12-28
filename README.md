@@ -18,8 +18,8 @@ Me interesa la resolución de problemas mediante el análisis de datos, la optim
 
 ## Otros proyectos
 
-- **Comunicación de datos** · [La autopista invisible](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/visualizacion/tp-07-autopista-invisible)
-- **Redes y experiencia de uso** · [Servidor local de archivos](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-iv/servidor-local)
-- **Clasificación y recomendación** · [Predicción de géneros musicales](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-02-generos)
-- **Métodos computacionales** · [Optimización de trayectorias](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/metodos/tp-02-trayectorias)
-- **Visión por computadora** · [Autoservicio de supermercado con IA](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-04-autoservicio)
+- [La autopista invisible](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/visualizacion/tp-07-autopista-invisible) — Comunicación y visualización de datos.
+- [Puro Diseño](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/diseno/puro-diseno) — Diseño de producto y experiencia de usuario.
+- [Servidor local de archivos](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-iv/servidor-local) — Redes y experiencia de uso.
+- [Predicción de géneros musicales](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-02-generos) — Clasificación y recomendación.
+- [Autoservicio de supermercado con IA](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-04-autoservicio) — Visión por computadora.
