@@ -1,18 +1,20 @@
 # Victoria Iasillo
 
-Soy estudiante avanzada de la **Licenciatura en Tecnología Digital** en la Universidad Torcuato Di Tella. Me interesa conectar las necesidades de las personas con las decisiones de negocio y la tecnología.
+Soy estudiante avanzada de la **Licenciatura en Tecnología Digital** en la Universidad Torcuato Di Tella, con formación interdisciplinaria en tecnología, negocios y diseño.
 
-Busco una pasantía en **consultoría tecnológica, Business Analysis, Product Management o transformación digital**. Mis proyectos combinan investigación de usuarios, análisis de datos, optimización de procesos y diseño de soluciones digitales.
+Me interesa la resolución de problemas mediante el análisis de datos, la optimización de procesos y el desarrollo de soluciones digitales. Busco oportunidades de crecimiento profesional en **consultoría tecnológica, Business Analysis, Product Management y transformación digital**.
+
+[LinkedIn](https://www.linkedin.com/in/victoria-iasillo/) · [Proyectos académicos](https://github.com/VictoriaIasillo/proyectos-utdt) · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop)
 
 ## Proyectos destacados
 
 | Proyecto | Descripción y competencias aplicadas |
 | :--- | :--- |
-| 01 · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop) | Extensión modular para Obsidian que reúne escritorios personalizables, paneles y navegación integrada. Definición de requerimientos, priorización de funcionalidades, diseño de producto e implementación iterativa asistida por IA con Codex. |
-| 02 · [TrámitesFácil](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/gestion-de-proyectos-digitales/tramites-facil) | Diseño de una solución para que las personas mayores puedan completar trámites digitales y pedir ayuda sin perder el avance. Investigación de necesidades, priorización con Kano y MoSCoW, requisitos, historias de usuario y planificación del MVP. |
-| 03 · [Logística de primera milla](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-v/tp-02-primera-milla) | Asignación de 1.100 vendedores a 310 depósitos mediante modelado matemático y algoritmos heurísticos en C++. El intercambio de asignaciones redujo un **7,33 %** el costo simulado y mantuvo la cobertura total. |
-| 04 · [Predicción de abandono de clientes](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-01-abandono) | Modelos predictivos para orientar estrategias de retención sobre una base de 7.043 clientes. Análisis exploratorio, machine learning y validación con Python, pandas y scikit-learn. El modelo con sobremuestreo detectó 74 bajas más y generó 150 falsas alarmas adicionales en la prueba. |
-| 05 · [LOGI](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/diseno-interactivo/logi) | Diseño de un servicio de logística doméstica para Buenos Aires en 2040. Investigación de usuarios, análisis de escenarios futuros, prototipado interactivo y pruebas de usabilidad para mejorar el flujo de pedidos y entregas. |
+| [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop) | Desarrollo de una extensión modular para Obsidian orientada a optimizar flujos de trabajo digitales mediante escritorios personalizables, paneles y navegación integrada. Diseño de producto, definición de requerimientos e implementación iterativa asistida por IA. |
+| [Predicción de abandono de clientes](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-01-abandono) | Desarrollo de modelos predictivos para identificar clientes con riesgo de abandono y orientar estrategias de retención comercial. Análisis exploratorio de datos, Machine Learning y evaluación de modelos con Python, pandas y scikit-learn. |
+| [Logística de primera milla](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-v/tp-02-primera-milla) | Optimización de una red logística mediante modelado matemático y algoritmos de asignación en C++. Evaluación de alternativas para minimizar costos de transporte y mejorar la eficiencia operativa. |
+| [TrámitesFácil](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/gestion-de-proyectos-digitales/tramites-facil) | Diseño de una solución digital para facilitar la realización de trámites a personas mayores. Investigación de necesidades, definición de requerimientos, priorización mediante Kano y MoSCoW y planificación del MVP. |
+| [LOGI](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/diseno-interactivo/logi) | Diseño conceptual de un servicio de logística doméstica en un escenario futuro. Investigación de usuarios, análisis de tendencias, prototipado interactivo y evaluación de usabilidad. |
 
 ## Otros proyectos
 
@@ -21,7 +23,3 @@ Busco una pasantía en **consultoría tecnológica, Business Analysis, Product M
 - **Clasificación y recomendación** · [Predicción de géneros musicales](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-02-generos)
 - **Métodos computacionales** · [Optimización de trayectorias](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/metodos/tp-02-trayectorias)
 - **Visión por computadora** · [Autoservicio de supermercado con IA](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-04-autoservicio)
-
-## Recorrido académico y proyecto personal
-
-[Explorar los 12 trabajos de TD I a VI y otras materias](https://github.com/VictoriaIasillo/proyectos-utdt) · [Ver el repositorio personal de Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop)
