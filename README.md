@@ -1,18 +1,18 @@
 # Victoria Iasillo
 
-Soy estudiante avanzada de la **Licenciatura en Tecnología Digital** en la Universidad Torcuato Di Tella. Busco una pasantía en consultoría tecnológica, Business Analysis, Product Management o transformación digital.
+Soy estudiante avanzada de la **Licenciatura en Tecnología Digital** en la Universidad Torcuato Di Tella. Me interesa conectar las necesidades de las personas con las decisiones de negocio y la tecnología.
 
-Me interesa entender dónde se traba una tarea, convertir esa necesidad en requisitos y usar datos para decidir qué construir.
+Busco una pasantía en **consultoría tecnológica, Business Analysis, Product Management o transformación digital**. Mis proyectos combinan investigación de usuarios, análisis de datos, optimización de procesos y diseño de soluciones digitales.
 
 ## Proyectos destacados
 
-| Proyecto | Mi aporte y resultados |
-| :----------------------- | :------------------------------------------- |
-| 01 · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop) | Desarrollé con asistencia de Codex un plugin para cambiar de actividad en Obsidian sin reorganizar las notas. La versión 0.10.0 superó 91 pruebas de Node y 8 de despliegue. |
-| 02 · [TrámitesFácil](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/gestion-de-proyectos-digitales/tramites-facil) | Propuse una app para acompañar a personas mayores en trámites digitales y definí sus secciones. El equipo priorizó la ayuda humana tras evaluar 10 funciones. |
-| 03 · [Logística de primera milla](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-v/tp-02-primera-milla) | Organicé gran parte del trabajo. En una simulación con 310 depósitos, el equipo redujo el costo un 7,33 % y asignó a los 1.100 vendedores. |
-| 04 · [Predicción de abandono de clientes](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-01-abandono) | Hice el análisis exploratorio y organicé el flujo de machine learning. En la muestra de prueba, el segundo modelo del equipo detectó 74 bajas más y generó 150 falsas alarmas adicionales. |
-| 05 · [LOGI](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/diseno-interactivo/logi) | Propuse explorar la logística doméstica en 2040. Tras probar el prototipo, el equipo revisó los avisos para que una entrega pendiente no bloqueara la siguiente. |
+| Proyecto | Descripción y competencias aplicadas |
+| :--- | :--- |
+| 01 · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop) | Extensión modular para Obsidian que reúne escritorios personalizables, paneles y navegación integrada. Definición de requerimientos, priorización de funcionalidades, diseño de producto e implementación iterativa asistida por IA con Codex. |
+| 02 · [TrámitesFácil](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/gestion-de-proyectos-digitales/tramites-facil) | Diseño de una solución para que las personas mayores puedan completar trámites digitales y pedir ayuda sin perder el avance. Investigación de necesidades, priorización con Kano y MoSCoW, requisitos, historias de usuario y planificación del MVP. |
+| 03 · [Logística de primera milla](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-v/tp-02-primera-milla) | Asignación de 1.100 vendedores a 310 depósitos mediante modelado matemático y algoritmos heurísticos en C++. El intercambio de asignaciones redujo un **7,33 %** el costo simulado y mantuvo la cobertura total. |
+| 04 · [Predicción de abandono de clientes](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/td-vi/tp-01-abandono) | Modelos predictivos para orientar estrategias de retención sobre una base de 7.043 clientes. Análisis exploratorio, machine learning y validación con Python, pandas y scikit-learn. El modelo con sobremuestreo detectó 74 bajas más y generó 150 falsas alarmas adicionales en la prueba. |
+| 05 · [LOGI](https://github.com/VictoriaIasillo/proyectos-utdt/tree/main/diseno-interactivo/logi) | Diseño de un servicio de logística doméstica para Buenos Aires en 2040. Investigación de usuarios, análisis de escenarios futuros, prototipado interactivo y pruebas de usabilidad para mejorar el flujo de pedidos y entregas. |
 
 ## Otros proyectos
 
