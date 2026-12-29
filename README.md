@@ -1,16 +1,18 @@
 # Victoria Iasillo
 
-Soy estudiante avanzada de la **Licenciatura en Tecnología Digital** en la Universidad Torcuato Di Tella, con formación interdisciplinaria en tecnología, negocios y diseño.
+Soy estudiante avanzada de la **Licenciatura en Tecnología Digital de la Universidad Torcuato Di Tella**, con formación interdisciplinaria en tecnología, negocios y diseño.
 
-Me interesa la resolución de problemas mediante el análisis de datos, la optimización de procesos y el desarrollo de soluciones digitales. Busco oportunidades de crecimiento profesional en **consultoría tecnológica, Business Analysis, Product Management y transformación digital**.
+Mi formación abarca programación, ciencia de datos, inteligencia artificial, optimización de procesos, gestión de proyectos digitales y diseño de producto. A través de proyectos académicos y personales, integro estas disciplinas para analizar problemas, evaluar alternativas y desarrollar soluciones tecnológicas.
+
+Busco oportunidades profesionales en **consultoría tecnológica, Business Analysis, Product Management y transformación digital**.
 
 [LinkedIn](https://www.linkedin.com/in/victoria-iasillo/) · [Proyectos académicos](https://github.com/VictoriaIasillo/proyectos-utdt) · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop)
 
 ## Competencias y tecnologías
 
-- **Negocio y gestión** · Análisis de requerimientos, optimización de procesos y evaluación de escenarios.
+- **Negocio y gestión** · Gestión de proyectos digitales, Scrum, análisis de requerimientos, optimización de procesos y evaluación de escenarios.
 - **Análisis de datos e IA** · Análisis exploratorio (EDA), visualización de datos y validación de modelos de machine learning.
-- **Producto y diseño** · Investigación de usuarios (UX research), priorización de funcionalidades y prototipado en Figma.
+- **Producto y diseño** · Design Thinking, investigación de usuarios (UX research), priorización de funcionalidades y prototipado en Figma.
 - **Herramientas tecnológicas** · Python (pandas y scikit-learn), C++ y TypeScript. Desarrollo asistido por IA con Codex.
 
 ## Proyectos destacados
