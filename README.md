@@ -6,6 +6,13 @@ Me interesa la resolución de problemas mediante el análisis de datos, la optim
 
 [LinkedIn](https://www.linkedin.com/in/victoria-iasillo/) · [Proyectos académicos](https://github.com/VictoriaIasillo/proyectos-utdt) · [Obsedian Desktop](https://github.com/VictoriaIasillo/obsedian-desktop)
 
+## Competencias y tecnologías
+
+- **Negocio y gestión** · Análisis de requerimientos, optimización de procesos y evaluación de escenarios.
+- **Análisis de datos e IA** · Análisis exploratorio (EDA), visualización de datos y validación de modelos de machine learning.
+- **Producto y diseño** · Investigación de usuarios (UX research), priorización de funcionalidades y prototipado en Figma.
+- **Herramientas tecnológicas** · Python (pandas y scikit-learn), C++ y TypeScript. Desarrollo asistido por IA con Codex.
+
 ## Proyectos destacados
 
 | Proyecto | Descripción y competencias aplicadas |
